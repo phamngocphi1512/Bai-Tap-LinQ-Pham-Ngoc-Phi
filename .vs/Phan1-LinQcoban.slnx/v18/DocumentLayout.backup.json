@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Lenovo Legion 5\\source\\repos\\Phan1-LinQcoban\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A57A6144-243F-4145-8179-3D5C281CADA4}|Phan1-LinQcoban\\Phan1-LinQcoban.csproj|c:\\users\\lenovo legion 5\\source\\repos\\phan1-linqcoban\\phan1-linqcoban\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A57A6144-243F-4145-8179-3D5C281CADA4}|Phan1-LinQcoban\\Phan1-LinQcoban.csproj|solutionrelative:phan1-linqcoban\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo Legion 5\\source\\repos\\Phan1-LinQcoban\\Phan1-LinQcoban\\Program.cs",
+              "RelativeDocumentMoniker": "Phan1-LinQcoban\\Program.cs",
+              "ToolTip": "C:\\Users\\Lenovo Legion 5\\source\\repos\\Phan1-LinQcoban\\Phan1-LinQcoban\\Program.cs",
+              "RelativeToolTip": "Phan1-LinQcoban\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T06:00:33.713Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

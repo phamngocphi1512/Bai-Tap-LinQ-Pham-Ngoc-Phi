@@ -1,0 +1,7 @@
+C:\Users\Lenovo Legion 5\source\repos\Phan1-LinQcoban\Phan1-LinQcoban\obj\Debug\Phan1-LinQcoban.csproj.AssemblyReference.cache
+C:\Users\Lenovo Legion 5\source\repos\Phan1-LinQcoban\Phan1-LinQcoban\obj\Debug\Phan1-LinQcoban.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo Legion 5\source\repos\Phan1-LinQcoban\Phan1-LinQcoban\bin\Debug\Phan1-LinQcoban.exe.config
+C:\Users\Lenovo Legion 5\source\repos\Phan1-LinQcoban\Phan1-LinQcoban\bin\Debug\Phan1-LinQcoban.exe
+C:\Users\Lenovo Legion 5\source\repos\Phan1-LinQcoban\Phan1-LinQcoban\bin\Debug\Phan1-LinQcoban.pdb
+C:\Users\Lenovo Legion 5\source\repos\Phan1-LinQcoban\Phan1-LinQcoban\obj\Debug\Phan1-LinQcoban.exe
+C:\Users\Lenovo Legion 5\source\repos\Phan1-LinQcoban\Phan1-LinQcoban\obj\Debug\Phan1-LinQcoban.pdb
