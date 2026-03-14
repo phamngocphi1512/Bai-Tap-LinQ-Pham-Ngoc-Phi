@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Lenovo Legion 5\\source\\repos\\BaiTapTrenLop\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6293CB0F-9B59-48D4-BDCD-33F7107F7C1F}|BaiTapTrenLop\\BaiTapTrenLop.csproj|c:\\users\\lenovo legion 5\\source\\repos\\baitaptrenlop\\baitaptrenlop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6293CB0F-9B59-48D4-BDCD-33F7107F7C1F}|BaiTapTrenLop\\BaiTapTrenLop.csproj|solutionrelative:baitaptrenlop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo Legion 5\\source\\repos\\BaiTapTrenLop\\BaiTapTrenLop\\Program.cs",
+              "RelativeDocumentMoniker": "BaiTapTrenLop\\Program.cs",
+              "ToolTip": "C:\\Users\\Lenovo Legion 5\\source\\repos\\BaiTapTrenLop\\BaiTapTrenLop\\Program.cs",
+              "RelativeToolTip": "BaiTapTrenLop\\Program.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAUwDoAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T07:53:57.866Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
