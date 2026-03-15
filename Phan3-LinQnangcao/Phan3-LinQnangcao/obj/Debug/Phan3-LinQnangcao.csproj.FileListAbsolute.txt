@@ -1,7 +1,0 @@
-C:\Users\Lenovo Legion 5\source\repos\Phan3-LinQnangcao\Phan3-LinQnangcao\bin\Debug\Phan3-LinQnangcao.exe.config
-C:\Users\Lenovo Legion 5\source\repos\Phan3-LinQnangcao\Phan3-LinQnangcao\bin\Debug\Phan3-LinQnangcao.exe
-C:\Users\Lenovo Legion 5\source\repos\Phan3-LinQnangcao\Phan3-LinQnangcao\bin\Debug\Phan3-LinQnangcao.pdb
-C:\Users\Lenovo Legion 5\source\repos\Phan3-LinQnangcao\Phan3-LinQnangcao\obj\Debug\Phan3-LinQnangcao.csproj.AssemblyReference.cache
-C:\Users\Lenovo Legion 5\source\repos\Phan3-LinQnangcao\Phan3-LinQnangcao\obj\Debug\Phan3-LinQnangcao.csproj.CoreCompileInputs.cache
-C:\Users\Lenovo Legion 5\source\repos\Phan3-LinQnangcao\Phan3-LinQnangcao\obj\Debug\Phan3-LinQnangcao.exe
-C:\Users\Lenovo Legion 5\source\repos\Phan3-LinQnangcao\Phan3-LinQnangcao\obj\Debug\Phan3-LinQnangcao.pdb
