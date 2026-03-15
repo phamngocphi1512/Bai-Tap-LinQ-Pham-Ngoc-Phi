@@ -1,7 +1,0 @@
-C:\Users\Lenovo Legion 5\source\repos\Phan2-LinQvoiObjiect\Phan2-LinQvoiObjiect\bin\Debug\Phan2-LinQvoiObjiect.exe.config
-C:\Users\Lenovo Legion 5\source\repos\Phan2-LinQvoiObjiect\Phan2-LinQvoiObjiect\bin\Debug\Phan2-LinQvoiObjiect.exe
-C:\Users\Lenovo Legion 5\source\repos\Phan2-LinQvoiObjiect\Phan2-LinQvoiObjiect\bin\Debug\Phan2-LinQvoiObjiect.pdb
-C:\Users\Lenovo Legion 5\source\repos\Phan2-LinQvoiObjiect\Phan2-LinQvoiObjiect\obj\Debug\Phan2-LinQvoiObjiect.csproj.AssemblyReference.cache
-C:\Users\Lenovo Legion 5\source\repos\Phan2-LinQvoiObjiect\Phan2-LinQvoiObjiect\obj\Debug\Phan2-LinQvoiObjiect.csproj.CoreCompileInputs.cache
-C:\Users\Lenovo Legion 5\source\repos\Phan2-LinQvoiObjiect\Phan2-LinQvoiObjiect\obj\Debug\Phan2-LinQvoiObjiect.exe
-C:\Users\Lenovo Legion 5\source\repos\Phan2-LinQvoiObjiect\Phan2-LinQvoiObjiect\obj\Debug\Phan2-LinQvoiObjiect.pdb
